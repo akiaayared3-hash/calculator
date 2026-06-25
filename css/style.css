@@ -1,0 +1,80 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    background-color: #000;
+    color: #fff;
+    width: 565px;
+    height: 1218px;
+    border-radius: 50px;
+    padding: 20px;
+    position: relative;
+
+}
+.tap-container{
+    padding: 0 30px;
+    display: flex;
+    justify-content: space-between;
+    height: 250px;
+}
+.header-icone img{
+    width: 18px;
+    height: 18px;
+    filter: invert(1);
+}
+
+.value{
+font-size: 130px;
+height: 150px;
+font-weight: 300px;
+text-align: right;
+margin-right: 20px;
+margin-bottom: 20px;
+}
+
+.buttons-container{
+    display: grid;
+    grid-template-rows: repeat(5,1fr);
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+.button{
+    background-color: #333;
+    border-radius: 50%;
+    font-size: 45px;
+    cursor: pointer;
+    height: 110px;
+    width: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: filter .3s;
+}
+.button.function{
+    color: #000;
+    background-color: #a5a5a5;
+}
+
+.button.operator{
+    background-color: #f1a33c;
+}
+.number-0{
+width: 250px;
+border-radius: 55px;
+justify-content: flex-start;
+padding-left: 43px;
+grid-column: 1/span 2;
+}
+
+.button:active,
+.button:focus{
+    filter: brightness(120%);
+}
